@@ -1,7 +1,8 @@
-import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useScrollAnimation } from '../../hooks/useScrollAnimation';
+import { useState } from 'react';
 
+// TODO: For real project, replace placeholder images and alt text with actual content representing each category.
 const categories = [
   {
     id: 'health',
@@ -15,25 +16,30 @@ const categories = [
     label: 'العقارات',
     image: '/assets/portfolio-building.png',
     alt: 'مبنى عقاري حديث',
+    href: '/real-estate',
   },
   {
     id: 'education',
     label: 'التعليم والتربية',
     image: 'https://picsum.photos/seed/education/545/374',
     alt: 'تعليم وتربية',
+    href: '/education',
   },
   {
     id: 'apps',
     label: 'التطبيقات والتقنية',
     image: 'https://picsum.photos/seed/apps/545/374',
     alt: 'تطبيقات وتقنية',
+    href: '/tech',
   },
   {
     id: 'development',
     label: 'التطوير والتأثير',
     image: 'https://picsum.photos/seed/development/545/374',
     alt: 'تطوير وتأثير',
+    href: '/influence',
   },
+  
 ];
 
 export default function ExpertiseSection() {
